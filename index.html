@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Koyel ❤️</title>
+<meta charset="UTF-8">
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #ff758c, #ff7eb3);
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+}
+
+.container {
+  position: relative;
+  top: 20%;
+  animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff4b6e;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff4b6e;
+  color: white;
+}
+
+#gift {
+  display: none;
+  margin-top: 20px;
+  font-size: 22px;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Floating Hearts */
+.heart {
+  position: absolute;
+  color: white;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  from {transform: translateY(100vh);}
+  to {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Hey My Beautiful Koyel 🧶❤️</h1>
+  <p>The girl who stitches love into everything she makes...</p>
+  <button onclick="showGift()">Open Your Valentine Gift 🎁</button>
+
+  <div id="gift">
+    <p>💖 Just like your crochet threads,</p>
+    <p>You have woven yourself into my heart forever 💕</p>
+    <p>Will you be my Valentine forever, Koyel? 🌹</p>
+    <h2>❤️ I LOVE YOU ❤️</h2>
+  </div>
+</div>
+
+<audio id="music" loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+</audio>
+
+<script>
+function showGift() {
+  document.getElementById("gift").style.display = "block";
+  document.getElementById("music").play();
+}
+
+// Floating hearts generator
+for (let i = 0; i < 30; i++) {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
